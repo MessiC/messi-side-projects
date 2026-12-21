@@ -1,0 +1,45 @@
+# Changelog — Summary
+
+Version history summary for the three side-project apps. Full per-release notes live in each app's private repository; this file records the public milestones.
+
+三款個人專案的版本摘要。完整逐版說明在各 App 的私人 repo；本檔只記錄公開里程碑。
+
+## Showcase Repo
+
+- **v1.2.0** (2026-12-21) — Clean-history restart of the showcase repository with the anonymized public files only: bilingual README, offline `resume.html`, side-projects diagram. Employers anonymized, city names removed, current-work section reframed as capabilities and methods. Known limit: language switch in `resume.html` covers headings; body text is Traditional Chinese.
+- **v1.1.3** (2026-12-21) — Anonymized offline `resume.html` to match the public experience page: employers shown as 深X半導體／長X存儲／美X半導體， city names removed, current-work section reframed as capabilities and methods with in-progress project list removed. Known limit: language switch covers headings; body text is Traditional Chinese.
+- **v1.1.2** (2026-12-21) — Synced offline `resume.html` to latest wording: R&D workbench axis (solidified analysis templates around defect events, unified planning/management of defect/yield/electrical/metrology results, integrated analysis scenarios, same main chain) and 長X存儲 0-to-1 build (10-person team development, big-data intelligent projects, later public listing). De-identified public version unchanged in scope; known limit: language switch covers headings, body text is Traditional Chinese.
+- **v1.1.1** (2026-12-21) — README download instructions now carry direct clickable links: raw `resume.html` download and whole-repo ZIP.
+- **v1.1.0** (2026-12-21) — Added `resume.html`, a single-file offline career visualization (de-identified public version, diagrams embedded), with README download instructions. Known limit: language switch covers headings; body text is Traditional Chinese.
+- **v1.0.0** (2026-12-21) — Bilingual showcase README, milestone CHANGELOG, side-projects diagram SVG. Showcase only, no source code.
+
+## 《踩點史記》Caidian Shiji — Footprint History
+
+- **v1.9.33** (2026-12-19) — Settings regrouped; automatic local calendar scanning (future 180 days, per-item confirmation into plan points); snapshots under Backup & Restore.
+- **v1.9.x line** — Clean no-seed builds, selectable place-library denominators (100/157/300), auto check-in with time+movement conditions, widgets, user-configurable title background, manual version matched to build.
+- **v1.8.x line** — Photo EXIF/XMP location reading, media-location permission, import merge with deduplication.
+- Earlier — Map/chronicle/standings structure, two-step delete confirmation as a standing rule, same-signing overwrite upgrades.
+
+## 《家底》Jiadi — Family Finance
+
+- **v0.2.68** (2026-12-19) — Real-estate price-query results auto-saved in full; reopening shows last result and query time.
+- **v0.2.67** — Candidate-property evaluation against transaction-price medians; candidates never enter net worth.
+- **v0.2.6x line** — Monthly-closing difference explanation with traceable sources; talent tax-refund tracking by year and stage; real-estate valuation as estimate + correction.
+- **v0.2.5x line** — Six-tab financial analysis; negative salary adjustment; dividend lookup with preview-confirm.
+- Earlier — Encrypted local storage, monthly closing, layered household/member statistics, unified Excel import template, OCR entry with per-item choice, up to 4 active household members.
+
+## 《家遊記》Jiayouji — Family Trip Planning
+
+- **v0.1.13** (2026-12-21) — Tolerant parsing for AI scoring/suggestions; budget three-range drafts; draft summary infographic.
+- **v0.1.12** — Fixed ten-dimension scoring with adjustable weights; suggestions target raising the score via per-dimension deductions.
+- **v0.1.11** — Score badge sync fix, tap-score detail popup, auto-generated important reminders.
+- **v0.1.10** — Day titles with route endpoints, three-layer folding (plan → day → place), planning tabs, confirmed-trips-only itinerary page.
+- **v0.1.9** — Random plan generation; open-data place import pack (1,101 places, 19 cities).
+- **v0.1.0–v0.1.8** — Five tabs, three-layer place model and scoring, parameter planning, share board publishing, AI optimisation with provider switching and monthly hard stop, Google Places with quota guardrails.
+
+## Shared Engineering Discipline
+
+- Every release carries version, date, additions, fixes, and known limits in the commit message and CHANGELOG.
+- Changed-area testing only; real-device confirmation tracked separately and stated plainly.
+- Same-signing overwrite installs preserve data; signing keys backed up encrypted, passphrases held separately.
+- No personal seed data in any release build; demo/test data never enters a personal profile.
