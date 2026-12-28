@@ -6,6 +6,8 @@ Version history summary for the three side-project apps. Full per-release notes 
 
 ## Showcase Repo
 
+- **v1.6.2** (2026-12-28) — Offline `resume.html` merged boundary/governance into the human–AI collaboration sentence: human sets goals, boundaries and acceptance criteria including data storage, backup/export and external-system (Google Drive/Notion) collaboration boundaries; AI handles implementation and verification; corrections distilled into standing rules. Replaced previous sentence, not added. Anonymization unchanged, no company/place names, no evaluation score. Known limit: language switch covers headings; body text is Traditional Chinese.
+
 - **v1.6.1** (2026-12-28) — Offline `resume.html` added one human–AI collaboration sentence in Side Projects: human sets goals, boundaries and acceptance criteria; AI handles implementation and verification; corrections distilled into standing rules; three personal apps and semiconductor engineering-data prototypes, three apps in ten days, 100+ version iterations. Anonymization unchanged, no company/place names, no evaluation score. Known limit: language switch covers headings; body text is Traditional Chinese.
 
 - **v1.6.0** (2026-12-28) — Offline `resume.html` added positioning to strengths opening: technical leader foundation, digital business partner (ITBP) method, forward-looking roadmap; four-discipline base (statistics, semiconductors, computer science, AI); output is tooling and efficiency, not directly yield or monetary outcomes. Anonymization unchanged, no company/place names, no evaluation score. Known limit: language switch covers headings; body text is Traditional Chinese.
