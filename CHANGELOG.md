@@ -6,6 +6,8 @@ Version history summary for the three side-project apps. Full per-release notes 
 
 ## Showcase Repo
 
+- **v1.6.0** (2026-12-28) — Offline `resume.html` added positioning to strengths opening: technical leader foundation, digital business partner (ITBP) method, forward-looking roadmap; four-discipline base (statistics, semiconductors, computer science, AI); output is tooling and efficiency, not directly yield or monetary outcomes. Anonymization unchanged, no company/place names, no evaluation score. Known limit: language switch covers headings; body text is Traditional Chinese.
+
 - **v1.5.0** (2026-12-28) — Offline `resume.html` clarified three points: 2013–2017 marketing-data period as deliberate learning where big-data technology iterated faster at low failure cost, later brought back to semiconductor engineering analysis; AI expert troubleshooting live in production integrating three years of event-handling cases for TF/lithography engineers; engineering analysis platform used by about 400 people across process development/process module domains. Language scores shown without years. Anonymization unchanged, no evaluation score in public version. Known limit: language switch covers headings; body text is Traditional Chinese.
 
 - **v1.4.1** (2026-12-28) — Offline `resume.html` clarified acting scope: section chief title with acting department-head scope overseeing two sections, cross-department priority/budget/resource decisions. Honest title, full scope; anonymization, outcomes, prototype description and patent links unchanged. Known limit: language switch covers headings; body text is Traditional Chinese.
